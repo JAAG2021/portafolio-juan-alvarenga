@@ -8,6 +8,7 @@ export const PORTFOLIO_DATA = {
   },
   ui: {
     projects: { es: "Proyectos", en: "Projects" },
+    consulting: { es: "Consultoría", en: "Consulting" },
     skills: { es: "Habilidades", en: "Skills" },
     contact: { es: "Contacto", en: "Contact" }
   },
@@ -72,15 +73,6 @@ export const PORTFOLIO_DATA = {
       }
     },
     {
-      name: "Óptica Lumina (E-commerce)",
-      repo: "https://github.com/JAAG2021/optica-lumina-ecommerce",
-      stack: ["HTML", "CSS", "JavaScript", "Consultoría E-commerce"],
-      description: {
-        es: "Consultoría e-commerce para el sector óptico: prototipo de tienda online más una metodología de auditoría y propuesta por fases para modernizar tiendas sobre PrestaShop. Marca anonimizada; entregables de cliente reservados.",
-        en: "E-commerce consulting for the optics sector: an online-store prototype plus an audit-and-phased-proposal methodology to modernize PrestaShop stores. Brand anonymized; client deliverables kept private."
-      }
-    },
-    {
       name: "CLC Studio Design",
       repo: "https://github.com/JAAG2021/clc-studio-design",
       stack: ["HTML", "CSS", "JavaScript"],
@@ -97,6 +89,38 @@ export const PORTFOLIO_DATA = {
         es: "Bot de trading algorítmico para MetaTrader, desarrollado en su lenguaje nativo MQL5.",
         en: "Algorithmic trading bot for MetaTrader, built in its native MQL5 language."
       }
+    }
+  ],
+  consulting: [
+    {
+      name: "CQ Corredores de Seguros",
+      sector: { es: "Correduría de seguros", en: "Insurance brokerage" },
+      services: ["Meta Ads", "Google Ads", "WhatsApp", "Email Marketing", "HubSpot CRM", "LinkedIn B2B", "n8n", "Contenido con IA"],
+      description: {
+        es: "Sistema Comercial 360°: estrategia de marketing multicanal y automatización comercial. Landing pages, anuncios en Meta y Google, secuencias de WhatsApp y email, captación y clasificación automática de prospectos en HubSpot, presencia B2B en LinkedIn y generación de contenido con IA.",
+        en: "360° Commercial System: multichannel marketing strategy and sales automation. Landing pages, Meta & Google ads, WhatsApp and email sequences, automatic lead capture and classification in HubSpot, B2B LinkedIn presence and AI-assisted content generation."
+      },
+      link: null
+    },
+    {
+      name: "GW Seguros",
+      sector: { es: "Correduría de seguros", en: "Insurance brokerage" },
+      services: ["Meta Ads", "Google Ads", "WhatsApp", "Email Marketing", "HubSpot CRM", "LinkedIn B2B", "Contenido con IA"],
+      description: {
+        es: "Propuesta e implementación de marketing automatizado (Plan Base Orgánico): paquete completo de campaña con landing pages, anuncios, secuencias de WhatsApp y email, CRM en HubSpot, contenido B2B en LinkedIn, presentación ejecutiva y generación de contenido visual.",
+        en: "Automated-marketing proposal and rollout (organic base plan): a full campaign package with landing pages, ads, WhatsApp and email sequences, HubSpot CRM, B2B LinkedIn content, an executive presentation and automated visual-content generation."
+      },
+      link: null
+    },
+    {
+      name: "Óptica Lumina",
+      sector: { es: "E-commerce · sector óptico", en: "E-commerce · optics" },
+      services: ["Auditoría E-commerce", "PrestaShop", "Prototipo web", "Estrategia por fases"],
+      description: {
+        es: "Consultoría e-commerce para el sector óptico: auditoría del sitio actual, prototipo de tienda online y propuesta por fases para modernizar sobre PrestaShop. Marca anonimizada.",
+        en: "E-commerce consulting for the optics sector: audit of the current site, an online-store prototype and a phased proposal to modernize on PrestaShop. Brand anonymized."
+      },
+      link: "https://github.com/JAAG2021/optica-lumina-ecommerce"
     }
   ],
   skills: [

@@ -34,6 +34,17 @@ test("TRANSFORMER project is present with MQL5 stack", () => {
   assert.deepEqual(transformer.stack, ["MQL5"]);
 });
 
+test("every consulting entry has a name, bilingual sector, services and bilingual description", () => {
+  assert.ok(Array.isArray(PORTFOLIO_DATA.consulting) && PORTFOLIO_DATA.consulting.length >= 1);
+  for (const item of PORTFOLIO_DATA.consulting) {
+    assert.ok(item.name);
+    assert.ok(item.sector.es && item.sector.en);
+    assert.ok(Array.isArray(item.services) && item.services.length > 0);
+    assert.ok(item.description.es && item.description.en);
+    assert.ok(item.link === null || /^https:\/\//.test(item.link));
+  }
+});
+
 test("every skill category has a bilingual label and bilingual items", () => {
   assert.ok(PORTFOLIO_DATA.skills.length >= 1);
   for (const group of PORTFOLIO_DATA.skills) {

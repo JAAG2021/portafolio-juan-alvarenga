@@ -100,7 +100,8 @@ main {
   gap: 1.25rem;
 }
 
-.project-card {
+.project-card,
+.consulting-card {
   background: var(--bg-elevated);
   border: 1px solid var(--border);
   border-radius: 10px;
@@ -108,12 +109,38 @@ main {
   transition: border-color 0.15s ease;
 }
 
-.project-card:hover {
+.project-card:hover,
+.consulting-card:hover {
   border-color: var(--accent);
 }
 
-.project-card h3 {
+.project-card h3,
+.consulting-card h3 {
   margin: 0 0 0.5rem;
+}
+
+.consulting-card h3 {
+  margin-bottom: 0.2rem;
+}
+
+.sector {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.case-tag {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
 }
 
 .badges {

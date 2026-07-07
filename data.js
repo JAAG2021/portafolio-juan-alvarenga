@@ -18,12 +18,12 @@ export const PORTFOLIO_DATA = {
   },
   projects: [
     {
-      name: "KronosJaag",
-      repo: "https://github.com/JAAG2021/KronosJaag",
-      stack: ["Python", "FastAPI", "PyTorch", "MQL5", "Streamlit", "WebSockets", "Telegram Bot API"],
+      name: "JAAGSOLUTIONS",
+      repo: "https://github.com/JAAG2021/jaagsolutions-paperclip",
+      stack: ["Paperclip", "AI Agents", "Node.js", "React", "Vite", "TypeScript", "Vercel"],
       description: {
-        es: "Ecosistema de trading algorítmico con IA para MetaTrader 5: modelo de predicción de precios, servidor FastAPI, Expert Advisor MQL5 y dashboard de monitoreo en tiempo real.",
-        en: "AI-driven algorithmic trading ecosystem for MetaTrader 5: price prediction model, FastAPI server, MQL5 Expert Advisor, and a real-time monitoring dashboard."
+        es: "Agencia de automatización B2B construida sobre el orquestador de agentes de IA Paperclip. Modela la empresa completa —organigrama de agentes de IA, objetivos, proyectos y gobernanza— y ofrece dos líneas de servicio para PYMEs: automatización de flujos de trabajo y desarrollo SaaS, con una web de marketing one-page (React + Vite) para captación de clientes.",
+        en: "B2B automation agency built on the Paperclip AI-agent orchestrator. It models the whole company —AI-agent org chart, goals, projects and governance— and offers two service lines for SMBs: workflow automation and SaaS development, plus a one-page marketing site (React + Vite) for lead generation."
       }
     },
     {
@@ -36,21 +36,21 @@ export const PORTFOLIO_DATA = {
       }
     },
     {
-      name: "JAAGSOLUTIONS",
-      repo: "https://github.com/JAAG2021/jaagsolutions-paperclip",
-      stack: ["Paperclip", "AI Agents", "Node.js", "React", "Vite", "TypeScript", "Vercel"],
-      description: {
-        es: "Agencia de automatización B2B construida sobre el orquestador de agentes de IA Paperclip. Modela la empresa completa —organigrama de agentes de IA, objetivos, proyectos y gobernanza— y ofrece dos líneas de servicio para PYMEs: automatización de flujos de trabajo y desarrollo SaaS, con una web de marketing one-page (React + Vite) para captación de clientes.",
-        en: "B2B automation agency built on the Paperclip AI-agent orchestrator. It models the whole company —AI-agent org chart, goals, projects and governance— and offers two service lines for SMBs: workflow automation and SaaS development, plus a one-page marketing site (React + Vite) for lead generation."
-      }
-    },
-    {
       name: "pixel-n8n-showcase",
       repo: "https://github.com/JAAG2021/pixel-n8n-showcase",
       stack: ["React", "Vite", "TypeScript", "Zustand", "React Flow", "Lottie", "Turbo"],
       description: {
         es: "Showcase web interactivo de flujos de automatización estilo n8n: un lienzo fiel al editor y un \"Modo Cliente\" que narra la venta en 3 actos con animaciones. Monorepo con su propio motor de simulación de workflows.",
         en: "Interactive web showcase of n8n-style automation flows: an editor-faithful canvas plus a \"Client Mode\" that tells the sales story in three animated acts. Monorepo with its own workflow-simulation engine."
+      }
+    },
+    {
+      name: "KronosJaag",
+      repo: "https://github.com/JAAG2021/KronosJaag",
+      stack: ["Python", "FastAPI", "PyTorch", "MQL5", "Streamlit", "WebSockets", "Telegram Bot API"],
+      description: {
+        es: "Ecosistema de trading algorítmico con IA para MetaTrader 5: modelo de predicción de precios, servidor FastAPI, Expert Advisor MQL5 y dashboard de monitoreo en tiempo real.",
+        en: "AI-driven algorithmic trading ecosystem for MetaTrader 5: price prediction model, FastAPI server, MQL5 Expert Advisor, and a real-time monitoring dashboard."
       }
     },
     {

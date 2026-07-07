@@ -35,3 +35,19 @@ test("toggleLang flips between 'es' and 'en'", () => {
   assert.equal(toggleLang("es"), "en");
   assert.equal(toggleLang("en"), "es");
 });
+
+test("getStoredLang falls back to 'es' when storage throws", () => {
+  const throwingStorage = {
+    getItem() { throw new Error("blocked"); },
+    setItem() { throw new Error("blocked"); }
+  };
+  assert.equal(getStoredLang(throwingStorage), "es");
+});
+
+test("setStoredLang does not throw when storage is unavailable", () => {
+  const throwingStorage = {
+    getItem() { throw new Error("blocked"); },
+    setItem() { throw new Error("blocked"); }
+  };
+  assert.doesNotThrow(() => setStoredLang(throwingStorage, "en"));
+});

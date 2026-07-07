@@ -46,3 +46,10 @@ test("skills has 4 categories, each with bilingual category label and items", ()
     }
   }
 });
+
+test("ui has bilingual labels for the fixed section headings", () => {
+  for (const key of ["projects", "skills", "contact"]) {
+    assert.ok(PORTFOLIO_DATA.ui[key].es);
+    assert.ok(PORTFOLIO_DATA.ui[key].en);
+  }
+});

@@ -6,6 +6,11 @@ export const PORTFOLIO_DATA = {
       en: "Full-stack developer, algorithmic trading & AI"
     }
   },
+  ui: {
+    projects: { es: "Proyectos", en: "Projects" },
+    skills: { es: "Habilidades", en: "Skills" },
+    contact: { es: "Contacto", en: "Contact" }
+  },
   contact: {
     emails: ["jaagsolutions@gmail.com", "inverjaag@gmail.com"],
     linkedin: "https://www.linkedin.com/in/juan-antonio-alvarenga-galindo-b609b4163",
@@ -56,7 +61,7 @@ export const PORTFOLIO_DATA = {
         { es: "React", en: "React" },
         { es: "Vite", en: "Vite" },
         { es: "Tailwind CSS", en: "Tailwind CSS" },
-        { es: "TanStack Router/Start", en: "TanStack Router/Start" },
+        { es: "TanStack Start/Router", en: "TanStack Start/Router" },
         { es: "Radix UI", en: "Radix UI" }
       ]
     },

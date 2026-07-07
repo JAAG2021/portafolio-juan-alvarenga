@@ -104,39 +104,62 @@ export const PORTFOLIO_DATA = {
       category: { es: "Frontend", en: "Frontend" },
       items: [
         { es: "React", en: "React" },
+        { es: "Next.js", en: "Next.js" },
+        { es: "TypeScript", en: "TypeScript" },
+        { es: "JavaScript", en: "JavaScript" },
+        { es: "HTML", en: "HTML" },
+        { es: "CSS", en: "CSS" },
         { es: "Vite", en: "Vite" },
         { es: "Tailwind CSS", en: "Tailwind CSS" },
+        { es: "shadcn/ui", en: "shadcn/ui" },
+        { es: "Radix UI", en: "Radix UI" },
         { es: "TanStack Start/Router", en: "TanStack Start/Router" },
-        { es: "Radix UI", en: "Radix UI" }
+        { es: "Zustand", en: "Zustand" },
+        { es: "React Flow", en: "React Flow" },
+        { es: "Lottie", en: "Lottie" }
       ]
     },
     {
-      category: { es: "Backend", en: "Backend" },
+      category: { es: "Backend & Datos", en: "Backend & Data" },
       items: [
+        { es: "Node.js", en: "Node.js" },
         { es: "Python", en: "Python" },
         { es: "FastAPI", en: "FastAPI" },
-        { es: "Node.js", en: "Node.js" },
-        { es: "PyTorch", en: "PyTorch" },
+        { es: "Prisma", en: "Prisma" },
         { es: "WebSockets", en: "WebSockets" },
+        { es: "Streamlit", en: "Streamlit" },
+        { es: "PyTorch", en: "PyTorch" },
         { es: "MQL5", en: "MQL5" }
       ]
     },
     {
-      category: { es: "Marketing/Ads", en: "Marketing/Ads" },
+      category: { es: "Automatización e IA", en: "Automation & AI" },
       items: [
-        { es: "Meta Ads (Facebook/Instagram)", en: "Meta Ads (Facebook/Instagram)" },
-        { es: "Automatización de campañas", en: "Campaign automation" }
+        { es: "n8n", en: "n8n" },
+        { es: "Agentes de IA", en: "AI Agents" },
+        { es: "Paperclip", en: "Paperclip" },
+        { es: "Prompt Engineering", en: "Prompt Engineering" },
+        { es: "Claude Code", en: "Claude Code" }
       ]
     },
     {
-      category: { es: "Herramientas", en: "Tools" },
+      category: { es: "DevOps & Herramientas", en: "DevOps & Tools" },
       items: [
         { es: "Git/GitHub", en: "Git/GitHub" },
-        { es: "Streamlit", en: "Streamlit" },
-        { es: "Telegram Bot API", en: "Telegram Bot API" },
+        { es: "Docker", en: "Docker" },
+        { es: "Vercel", en: "Vercel" },
+        { es: "Turbo (monorepo)", en: "Turbo (monorepo)" },
         { es: "MetaTrader 5", en: "MetaTrader 5" },
-        { es: "Lovable.dev", en: "Lovable.dev" },
-        { es: "Claude Code", en: "Claude Code" }
+        { es: "Telegram Bot API", en: "Telegram Bot API" },
+        { es: "Lovable.dev", en: "Lovable.dev" }
+      ]
+    },
+    {
+      category: { es: "Marketing & Consultoría", en: "Marketing & Consulting" },
+      items: [
+        { es: "Meta Ads (Facebook/Instagram)", en: "Meta Ads (Facebook/Instagram)" },
+        { es: "Automatización de campañas", en: "Campaign automation" },
+        { es: "Consultoría E-commerce", en: "E-commerce consulting" }
       ]
     }
   ]

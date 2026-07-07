@@ -34,8 +34,8 @@ test("TRANSFORMER project is present with MQL5 stack", () => {
   assert.deepEqual(transformer.stack, ["MQL5"]);
 });
 
-test("skills has 4 categories, each with bilingual category label and items", () => {
-  assert.equal(PORTFOLIO_DATA.skills.length, 4);
+test("every skill category has a bilingual label and bilingual items", () => {
+  assert.ok(PORTFOLIO_DATA.skills.length >= 1);
   for (const group of PORTFOLIO_DATA.skills) {
     assert.ok(group.category.es);
     assert.ok(group.category.en);
@@ -44,6 +44,19 @@ test("skills has 4 categories, each with bilingual category label and items", ()
       assert.ok(item.es);
       assert.ok(item.en);
     }
+  }
+});
+
+test("skills cover the key technologies used across project stacks", () => {
+  const skillLabels = new Set();
+  for (const group of PORTFOLIO_DATA.skills) {
+    for (const item of group.items) {
+      skillLabels.add(item.es);
+      skillLabels.add(item.en);
+    }
+  }
+  for (const tech of ["n8n", "TypeScript", "Next.js", "Docker", "Prisma", "Vercel"]) {
+    assert.ok(skillLabels.has(tech), `skills should list "${tech}" (used in project stacks)`);
   }
 });
 

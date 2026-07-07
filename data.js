@@ -36,12 +36,12 @@ export const PORTFOLIO_DATA = {
       }
     },
     {
-      name: "jaagsolutions-paperclip",
+      name: "JAAGSOLUTIONS",
       repo: "https://github.com/JAAG2021/jaagsolutions-paperclip",
-      stack: ["Node.js", "React", "TypeScript"],
+      stack: ["Paperclip", "AI Agents", "Node.js", "React", "Vite", "TypeScript", "Vercel"],
       description: {
-        es: "Personalización y despliegue del orquestador de agentes de IA open-source \"Paperclip\" para uso interno en JAAG Solutions.",
-        en: "Customization and deployment of the open-source AI agent orchestrator \"Paperclip\" for internal use at JAAG Solutions."
+        es: "Agencia de automatización B2B construida sobre el orquestador de agentes de IA Paperclip. Modela la empresa completa —organigrama de agentes de IA, objetivos, proyectos y gobernanza— y ofrece dos líneas de servicio para PYMEs: automatización de flujos de trabajo y desarrollo SaaS, con una web de marketing one-page (React + Vite) para captación de clientes.",
+        en: "B2B automation agency built on the Paperclip AI-agent orchestrator. It models the whole company —AI-agent org chart, goals, projects and governance— and offers two service lines for SMBs: workflow automation and SaaS development, plus a one-page marketing site (React + Vite) for lead generation."
       }
     },
     {

@@ -18,48 +18,12 @@ export const PORTFOLIO_DATA = {
   },
   projects: [
     {
-      name: "TRANSFORMER",
-      repo: "https://github.com/JAAG2021/TRANSFORMER",
-      stack: ["MQL5"],
-      description: {
-        es: "Bot de trading algorítmico para MetaTrader, desarrollado en su lenguaje nativo MQL5.",
-        en: "Algorithmic trading bot for MetaTrader, built in its native MQL5 language."
-      }
-    },
-    {
       name: "KronosJaag",
       repo: "https://github.com/JAAG2021/KronosJaag",
       stack: ["Python", "FastAPI", "PyTorch", "MQL5", "Streamlit", "WebSockets", "Telegram Bot API"],
       description: {
         es: "Ecosistema de trading algorítmico con IA para MetaTrader 5: modelo de predicción de precios, servidor FastAPI, Expert Advisor MQL5 y dashboard de monitoreo en tiempo real.",
         en: "AI-driven algorithmic trading ecosystem for MetaTrader 5: price prediction model, FastAPI server, MQL5 Expert Advisor, and a real-time monitoring dashboard."
-      }
-    },
-    {
-      name: "JAAGSOLUTIONS",
-      repo: "https://github.com/JAAG2021/jaagsolutions-paperclip",
-      stack: ["Paperclip", "AI Agents", "Node.js", "React", "Vite", "TypeScript", "Vercel"],
-      description: {
-        es: "Agencia de automatización B2B construida sobre el orquestador de agentes de IA Paperclip. Modela la empresa completa —organigrama de agentes de IA, objetivos, proyectos y gobernanza— y ofrece dos líneas de servicio para PYMEs: automatización de flujos de trabajo y desarrollo SaaS, con una web de marketing one-page (React + Vite) para captación de clientes.",
-        en: "B2B automation agency built on the Paperclip AI-agent orchestrator. It models the whole company —AI-agent org chart, goals, projects and governance— and offers two service lines for SMBs: workflow automation and SaaS development, plus a one-page marketing site (React + Vite) for lead generation."
-      }
-    },
-    {
-      name: "lawyers-seguros-web",
-      repo: "https://github.com/JAAG2021/lawyers-seguros-web",
-      stack: ["React", "TanStack Start/Router", "Vite", "Tailwind CSS", "Radix UI"],
-      description: {
-        es: "Sitio web de marketing para un despacho de abogados/corredores de seguros, diseñado en Lovable y personalizado a nivel de código.",
-        en: "Marketing website for a law firm / insurance brokerage, designed in Lovable and customized at the code level."
-      }
-    },
-    {
-      name: "pixel-n8n-showcase",
-      repo: "https://github.com/JAAG2021/pixel-n8n-showcase",
-      stack: ["React", "Vite", "TypeScript", "Zustand", "React Flow", "Lottie", "Turbo"],
-      description: {
-        es: "Showcase web interactivo de flujos de automatización estilo n8n: un lienzo fiel al editor y un \"Modo Cliente\" que narra la venta en 3 actos con animaciones. Monorepo con su propio motor de simulación de workflows.",
-        en: "Interactive web showcase of n8n-style automation flows: an editor-faithful canvas plus a \"Client Mode\" that tells the sales story in three animated acts. Monorepo with its own workflow-simulation engine."
       }
     },
     {
@@ -72,12 +36,48 @@ export const PORTFOLIO_DATA = {
       }
     },
     {
+      name: "JAAGSOLUTIONS",
+      repo: "https://github.com/JAAG2021/jaagsolutions-paperclip",
+      stack: ["Paperclip", "AI Agents", "Node.js", "React", "Vite", "TypeScript", "Vercel"],
+      description: {
+        es: "Agencia de automatización B2B construida sobre el orquestador de agentes de IA Paperclip. Modela la empresa completa —organigrama de agentes de IA, objetivos, proyectos y gobernanza— y ofrece dos líneas de servicio para PYMEs: automatización de flujos de trabajo y desarrollo SaaS, con una web de marketing one-page (React + Vite) para captación de clientes.",
+        en: "B2B automation agency built on the Paperclip AI-agent orchestrator. It models the whole company —AI-agent org chart, goals, projects and governance— and offers two service lines for SMBs: workflow automation and SaaS development, plus a one-page marketing site (React + Vite) for lead generation."
+      }
+    },
+    {
+      name: "pixel-n8n-showcase",
+      repo: "https://github.com/JAAG2021/pixel-n8n-showcase",
+      stack: ["React", "Vite", "TypeScript", "Zustand", "React Flow", "Lottie", "Turbo"],
+      description: {
+        es: "Showcase web interactivo de flujos de automatización estilo n8n: un lienzo fiel al editor y un \"Modo Cliente\" que narra la venta en 3 actos con animaciones. Monorepo con su propio motor de simulación de workflows.",
+        en: "Interactive web showcase of n8n-style automation flows: an editor-faithful canvas plus a \"Client Mode\" that tells the sales story in three animated acts. Monorepo with its own workflow-simulation engine."
+      }
+    },
+    {
+      name: "lawyers-seguros-web",
+      repo: "https://github.com/JAAG2021/lawyers-seguros-web",
+      stack: ["React", "TanStack Start/Router", "Vite", "Tailwind CSS", "Radix UI"],
+      description: {
+        es: "Sitio web de marketing para un despacho de abogados/corredores de seguros, diseñado en Lovable y personalizado a nivel de código.",
+        en: "Marketing website for a law firm / insurance brokerage, designed in Lovable and customized at the code level."
+      }
+    },
+    {
       name: "Electro_Dramas",
       repo: "https://github.com/JAAG2021/electro-dramas",
       stack: ["n8n", "Node.js", "AI Agents", "Prompt Engineering"],
       description: {
         es: "Framework de automatización de contenido: agentes de IA y un pipeline de n8n que generan microdramas y contenido social (guiones + prompts visuales para Runway/Kling), con lógica anti-repetición y monetización.",
         en: "Content-automation framework: AI agents and an n8n pipeline that generate microdramas and social content (scripts + visual prompts for Runway/Kling), with anti-repetition and monetization logic."
+      }
+    },
+    {
+      name: "Óptica Lumina (E-commerce)",
+      repo: "https://github.com/JAAG2021/optica-lumina-ecommerce",
+      stack: ["HTML", "CSS", "JavaScript", "Consultoría E-commerce"],
+      description: {
+        es: "Consultoría e-commerce para el sector óptico: prototipo de tienda online más una metodología de auditoría y propuesta por fases para modernizar tiendas sobre PrestaShop. Marca anonimizada; entregables de cliente reservados.",
+        en: "E-commerce consulting for the optics sector: an online-store prototype plus an audit-and-phased-proposal methodology to modernize PrestaShop stores. Brand anonymized; client deliverables kept private."
       }
     },
     {
@@ -90,12 +90,12 @@ export const PORTFOLIO_DATA = {
       }
     },
     {
-      name: "Óptica Lumina (E-commerce)",
-      repo: "https://github.com/JAAG2021/optica-lumina-ecommerce",
-      stack: ["HTML", "CSS", "JavaScript", "Consultoría E-commerce"],
+      name: "TRANSFORMER",
+      repo: "https://github.com/JAAG2021/TRANSFORMER",
+      stack: ["MQL5"],
       description: {
-        es: "Consultoría e-commerce para el sector óptico: prototipo de tienda online más una metodología de auditoría y propuesta por fases para modernizar tiendas sobre PrestaShop. Marca anonimizada; entregables de cliente reservados.",
-        en: "E-commerce consulting for the optics sector: an online-store prototype plus an audit-and-phased-proposal methodology to modernize PrestaShop stores. Brand anonymized; client deliverables kept private."
+        es: "Bot de trading algorítmico para MetaTrader, desarrollado en su lenguaje nativo MQL5.",
+        en: "Algorithmic trading bot for MetaTrader, built in its native MQL5 language."
       }
     }
   ],

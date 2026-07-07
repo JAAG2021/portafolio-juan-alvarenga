@@ -20,7 +20,7 @@ export const PORTFOLIO_DATA = {
     {
       name: "JAAGSOLUTIONS",
       repo: "https://github.com/JAAG2021/jaagsolutions-paperclip",
-      stack: ["Paperclip", "AI Agents", "Node.js", "React", "Vite", "TypeScript", "Vercel"],
+      stack: ["Paperclip", "AI Agents", "Node.js", "Express", "PostgreSQL", "better-auth", "React", "Vite", "TypeScript", "Vercel"],
       description: {
         es: "Agencia de automatización B2B construida sobre el orquestador de agentes de IA Paperclip. Modela la empresa completa —organigrama de agentes de IA, objetivos, proyectos y gobernanza— y ofrece dos líneas de servicio para PYMEs: automatización de flujos de trabajo y desarrollo SaaS, con una web de marketing one-page (React + Vite) para captación de clientes.",
         en: "B2B automation agency built on the Paperclip AI-agent orchestrator. It models the whole company —AI-agent org chart, goals, projects and governance— and offers two service lines for SMBs: workflow automation and SaaS development, plus a one-page marketing site (React + Vite) for lead generation."
@@ -29,7 +29,7 @@ export const PORTFOLIO_DATA = {
     {
       name: "INVERJAAG",
       repo: "https://github.com/JAAG2021/webinverjaag",
-      stack: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "Prisma", "n8n", "Docker"],
+      stack: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "Prisma", "PostgreSQL", "n8n", "Docker", "Caddy", "Meta Conversions API"],
       description: {
         es: "Sitio web y automatización de INVERJAAG: catálogo de Expert Advisors de trading con demos descargables, captación de leads y panel de administración, desplegado con Docker + Nginx y flujos de n8n.",
         en: "INVERJAAG website and automation: a catalog of trading Expert Advisors with downloadable demos, lead capture and an admin panel, deployed with Docker + Nginx and n8n workflows."
@@ -47,7 +47,7 @@ export const PORTFOLIO_DATA = {
     {
       name: "KronosJaag",
       repo: "https://github.com/JAAG2021/KronosJaag",
-      stack: ["Python", "FastAPI", "PyTorch", "MQL5", "Streamlit", "WebSockets", "Telegram Bot API"],
+      stack: ["Python", "FastAPI", "PyTorch", "CUDA", "MQL5", "Streamlit", "WebSockets", "Telegram Bot API", "VPS/Cloud"],
       description: {
         es: "Ecosistema de trading algorítmico con IA para MetaTrader 5: modelo de predicción de precios, servidor FastAPI, Expert Advisor MQL5 y dashboard de monitoreo en tiempo real.",
         en: "AI-driven algorithmic trading ecosystem for MetaTrader 5: price prediction model, FastAPI server, MQL5 Expert Advisor, and a real-time monitoring dashboard."
@@ -65,7 +65,7 @@ export const PORTFOLIO_DATA = {
     {
       name: "Electro_Dramas",
       repo: "https://github.com/JAAG2021/electro-dramas",
-      stack: ["n8n", "Node.js", "AI Agents", "Prompt Engineering"],
+      stack: ["n8n", "Node.js", "AI Agents", "OpenAI", "ElevenLabs", "Runway", "Prompt Engineering"],
       description: {
         es: "Framework de automatización de contenido: agentes de IA y un pipeline de n8n que generan microdramas y contenido social (guiones + prompts visuales para Runway/Kling), con lógica anti-repetición y monetización.",
         en: "Content-automation framework: AI agents and an n8n pipeline that generate microdramas and social content (scripts + visual prompts for Runway/Kling), with anti-repetition and monetization logic."
@@ -123,12 +123,16 @@ export const PORTFOLIO_DATA = {
       category: { es: "Backend & Datos", en: "Backend & Data" },
       items: [
         { es: "Node.js", en: "Node.js" },
+        { es: "Express", en: "Express" },
         { es: "Python", en: "Python" },
         { es: "FastAPI", en: "FastAPI" },
+        { es: "PostgreSQL", en: "PostgreSQL" },
         { es: "Prisma", en: "Prisma" },
+        { es: "better-auth", en: "better-auth" },
         { es: "WebSockets", en: "WebSockets" },
         { es: "Streamlit", en: "Streamlit" },
         { es: "PyTorch", en: "PyTorch" },
+        { es: "CUDA / GPU", en: "CUDA / GPU" },
         { es: "MQL5", en: "MQL5" }
       ]
     },
@@ -138,15 +142,21 @@ export const PORTFOLIO_DATA = {
         { es: "n8n", en: "n8n" },
         { es: "Agentes de IA", en: "AI Agents" },
         { es: "Paperclip", en: "Paperclip" },
+        { es: "OpenAI API", en: "OpenAI API" },
+        { es: "ElevenLabs", en: "ElevenLabs" },
+        { es: "Runway", en: "Runway" },
         { es: "Prompt Engineering", en: "Prompt Engineering" },
         { es: "Claude Code", en: "Claude Code" }
       ]
     },
     {
-      category: { es: "DevOps & Herramientas", en: "DevOps & Tools" },
+      category: { es: "DevOps & Infraestructura", en: "DevOps & Infrastructure" },
       items: [
         { es: "Git/GitHub", en: "Git/GitHub" },
         { es: "Docker", en: "Docker" },
+        { es: "Nginx", en: "Nginx" },
+        { es: "Caddy", en: "Caddy" },
+        { es: "Despliegue en VPS / Cloud", en: "VPS / Cloud deployment" },
         { es: "Vercel", en: "Vercel" },
         { es: "Turbo (monorepo)", en: "Turbo (monorepo)" },
         { es: "MetaTrader 5", en: "MetaTrader 5" },
@@ -158,6 +168,7 @@ export const PORTFOLIO_DATA = {
       category: { es: "Marketing & Consultoría", en: "Marketing & Consulting" },
       items: [
         { es: "Meta Ads (Facebook/Instagram)", en: "Meta Ads (Facebook/Instagram)" },
+        { es: "Meta Conversions API", en: "Meta Conversions API" },
         { es: "Automatización de campañas", en: "Campaign automation" },
         { es: "Consultoría E-commerce", en: "E-commerce consulting" }
       ]

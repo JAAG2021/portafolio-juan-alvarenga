@@ -55,7 +55,7 @@ test("skills cover the key technologies used across project stacks", () => {
       skillLabels.add(item.en);
     }
   }
-  for (const tech of ["n8n", "TypeScript", "Next.js", "Docker", "Prisma", "Vercel"]) {
+  for (const tech of ["n8n", "TypeScript", "Next.js", "Docker", "Prisma", "PostgreSQL", "Vercel"]) {
     assert.ok(skillLabels.has(tech), `skills should list "${tech}" (used in project stacks)`);
   }
 });

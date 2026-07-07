@@ -17,8 +17,8 @@ test("contact has both emails, linkedin and github", () => {
   assert.equal(PORTFOLIO_DATA.contact.github, "https://github.com/JAAG2021");
 });
 
-test("there are exactly 4 projects, each with a repo URL, stack and bilingual description", () => {
-  assert.equal(PORTFOLIO_DATA.projects.length, 4);
+test("every project has a name, a JAAG2021 repo URL, a stack and a bilingual description", () => {
+  assert.ok(PORTFOLIO_DATA.projects.length >= 1);
   for (const project of PORTFOLIO_DATA.projects) {
     assert.ok(project.name);
     assert.match(project.repo, /^https:\/\/github\.com\/JAAG2021\//);

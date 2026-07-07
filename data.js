@@ -52,6 +52,51 @@ export const PORTFOLIO_DATA = {
         es: "Sitio web de marketing para un despacho de abogados/corredores de seguros, diseñado en Lovable y personalizado a nivel de código.",
         en: "Marketing website for a law firm / insurance brokerage, designed in Lovable and customized at the code level."
       }
+    },
+    {
+      name: "pixel-n8n-showcase",
+      repo: "https://github.com/JAAG2021/pixel-n8n-showcase",
+      stack: ["React", "Vite", "TypeScript", "Zustand", "React Flow", "Lottie", "Turbo"],
+      description: {
+        es: "Showcase web interactivo de flujos de automatización estilo n8n: un lienzo fiel al editor y un \"Modo Cliente\" que narra la venta en 3 actos con animaciones. Monorepo con su propio motor de simulación de workflows.",
+        en: "Interactive web showcase of n8n-style automation flows: an editor-faithful canvas plus a \"Client Mode\" that tells the sales story in three animated acts. Monorepo with its own workflow-simulation engine."
+      }
+    },
+    {
+      name: "INVERJAAG",
+      repo: "https://github.com/JAAG2021/webinverjaag",
+      stack: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "Prisma", "n8n", "Docker"],
+      description: {
+        es: "Sitio web y automatización de INVERJAAG: catálogo de Expert Advisors de trading con demos descargables, captación de leads y panel de administración, desplegado con Docker + Nginx y flujos de n8n.",
+        en: "INVERJAAG website and automation: a catalog of trading Expert Advisors with downloadable demos, lead capture and an admin panel, deployed with Docker + Nginx and n8n workflows."
+      }
+    },
+    {
+      name: "Electro_Dramas",
+      repo: "https://github.com/JAAG2021/electro-dramas",
+      stack: ["n8n", "Node.js", "AI Agents", "Prompt Engineering"],
+      description: {
+        es: "Framework de automatización de contenido: agentes de IA y un pipeline de n8n que generan microdramas y contenido social (guiones + prompts visuales para Runway/Kling), con lógica anti-repetición y monetización.",
+        en: "Content-automation framework: AI agents and an n8n pipeline that generate microdramas and social content (scripts + visual prompts for Runway/Kling), with anti-repetition and monetization logic."
+      }
+    },
+    {
+      name: "CLC Studio Design",
+      repo: "https://github.com/JAAG2021/clc-studio-design",
+      stack: ["HTML", "CSS", "JavaScript"],
+      description: {
+        es: "Sitio web multipágina para el estudio de diseño CLC: landing, proyectos, noticias y páginas legales, con animaciones y contenido multimedia.",
+        en: "Multi-page website for the CLC design studio: landing, projects, news and legal pages, with animations and multimedia content."
+      }
+    },
+    {
+      name: "Óptica Lumina (E-commerce)",
+      repo: "https://github.com/JAAG2021/optica-lumina-ecommerce",
+      stack: ["HTML", "CSS", "JavaScript", "Consultoría E-commerce"],
+      description: {
+        es: "Consultoría e-commerce para el sector óptico: prototipo de tienda online más una metodología de auditoría y propuesta por fases para modernizar tiendas sobre PrestaShop. Marca anonimizada; entregables de cliente reservados.",
+        en: "E-commerce consulting for the optics sector: an online-store prototype plus an audit-and-phased-proposal methodology to modernize PrestaShop stores. Brand anonymized; client deliverables kept private."
+      }
     }
   ],
   skills: [
